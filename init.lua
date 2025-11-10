@@ -1,2 +1,2 @@
-require("Junzhe.core")
-require("Junzhe.lazy")
+require("river.core")
+require("river.lazy")

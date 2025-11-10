@@ -1,3 +1,3 @@
-require("Junzhe.core.keymaps")
-require("Junzhe.core.options")
-require("Junzhe.core.neovide")
+require("river.core.keymaps")
+require("river.core.options")
+require("river.core.neovide")
